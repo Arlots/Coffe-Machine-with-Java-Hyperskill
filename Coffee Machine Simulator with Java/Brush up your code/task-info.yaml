@@ -6,16 +6,6 @@ files:
   - name: test/CoffeeMachineTest.java
     visible: false
     learner_created: false
-  - name: src/machine/coffee.java
-    visible: true
-    learner_created: true
-  - name: src/machine/machine.java
-    visible: true
-    learner_created: true
 feedback_link: https://hyperskill.org/projects/33/stages/180/implement#comment
 status: Solved
-feedback:
-  message: Well done! You've finished the project. Select a new project on <a href="https://hyperskill.org/projects">Hyperskill</a>
-    to continue learning.
-  time: "Tue, 28 Oct 2025 02:54:55 UTC"
 record: -1

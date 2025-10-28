@@ -1,5 +1,5 @@
 content:
-  - "Basic literals  numbers, strings and characters (1)"
+  - "Basic literals  numbers, strings and characters"
   - Printing data
   - Reading user's input with Scanner
   - Integer types and operations
@@ -13,7 +13,7 @@ content:
   - While and do-while loops
   - Break and continue. Branching
   - Declaring methods
-  - Multiple conditions  switch (1)
+  - Multiple conditions  switch
   - Functional decomposition
   - Array
   - Arrays as parameters
@@ -23,3 +23,4 @@ content:
   - Initializing new instances. Constructor
   - Static members
   - Combining constants with enum
+  - Switch expression
